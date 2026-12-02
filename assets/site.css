@@ -1,0 +1,23 @@
+*{box-sizing:border-box;margin:0;padding:0}
+body{font-family:system-ui,-apple-system,"Segoe UI",sans-serif;background:#0f1020;color:#eef;min-height:100vh}
+a{color:#8fd3ff}
+header{display:flex;align-items:center;justify-content:space-between;padding:14px 20px;background:#16182e;border-bottom:1px solid #26294a}
+header .logo{font-weight:800;font-size:1.3rem;color:#ffd166;text-decoration:none}
+header nav a{margin-left:16px;text-decoration:none;color:#ccd}
+main{max-width:1100px;margin:0 auto;padding:20px}
+h1{font-size:1.6rem;margin:10px 0 18px}
+.grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(200px,1fr));gap:16px}
+.card{background:#1b1e3a;border-radius:14px;overflow:hidden;text-decoration:none;color:#eef;transition:transform .15s}
+.card:hover{transform:translateY(-3px)}
+.card .thumb{height:120px;display:flex;align-items:center;justify-content:center;font-size:3rem}
+.card .info{padding:10px 12px}
+.card .info b{display:block}
+.card .info small{color:#99a}
+.ad-slot{width:100%;margin:18px auto;min-height:90px;max-width:970px;display:flex;align-items:center;justify-content:center;color:#556;border:1px dashed #334;border-radius:8px;font-size:.8rem}
+.game-wrap{display:flex;flex-direction:column;align-items:center}
+canvas{background:#000;border-radius:12px;max-width:100%;touch-action:none}
+.howto{max-width:640px;margin:14px auto;color:#bbc;line-height:1.5}
+.btn{background:#ffd166;color:#222;border:0;border-radius:10px;padding:10px 18px;font-weight:700;cursor:pointer;margin:6px}
+footer{text-align:center;padding:24px;color:#778;font-size:.85rem}
+.prose{max-width:760px;line-height:1.65}
+.prose h2{margin:20px 0 8px}

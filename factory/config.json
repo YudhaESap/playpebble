@@ -1,0 +1,10 @@
+{
+  "site_name": "PlayPebble",
+  "domain": "https://YOUR-GITHUB-USERNAME.github.io/playpebble",
+  "contact_email": "YOUR-EMAIL@example.com",
+  "adsense_pub": "",
+  "daily_new_games": 1,
+  "kill_rules": {"min_days_live": 14, "min_daily_plays": 20, "min_avg_session_sec": 45},
+  "scale_rules": {"daily_plays_to_promote": 200},
+  "ad_spend_cap_usd_per_day": 0
+}
