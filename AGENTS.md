@@ -1,14 +1,25 @@
-# PlayPebble – daily agent runbook
+# PlayPebble – studio operating plan
 
-Every day the scheduled run does these steps in order. Each step is one "agent role".
+Goal: net profit (revenue − costs) every month, growing month over month. Costs are $0 by default (GitHub Pages hosting, no paid ads); keep them there until revenue proves a channel.
 
-1. **Trend scout** – Search the web for casual/hyper-casual mechanics trending this week (CrazyGames/Poki "new & hot", app-store top free casual). Pick ONE mechanic not already in `games/`. Mechanics only: never copy another game's code, art, name, characters or level layouts.
-2. **Game builder** – Create `games/<slug>/game.js` + `meta.json` following the existing games' pattern:
-   one `<canvas id="c">`, pointer + keyboard controls, `track("game_start"|"game_over"|"play_again")`, `best()` for high scores, a retry on game over, no external assets (draw in code). Original title; quick web check that the title isn't an existing game/trademark.
-3. **Improver** – Read the latest report. For each game marked KILL/REWORK, either set `"status":"killed"` in its meta.json or make one concrete improvement (difficulty curve, juice, clearer goal) and note it in `CHANGELOG.md`.
-4. **Build + QA** – `python factory/build.py && python factory/qa.py`. If QA fails for the new game, fix it; if it still fails, delete it. Never publish a failing game.
-5. **Publish** – commit and push to the GitHub repo (GitHub Pages serves `dist/` via the workflow).
-6. **Promoter** – write 3 short social posts + 1 vertical-video script for the new game (save in `promo/<date>.md`). Do not post anywhere without the owner's approval.
-7. **Analyst + report** – update `metrics/daily.csv` from Google Analytics/AdSense, run `python factory/report.py`, and email the report to the owner.
+## Revenue engine (in priority order)
+1. **Portal syndication** – the same HTML5 games submitted to GameDistribution / CrazyGames / Poki / itch.io earn ad revenue share on their traffic. Fastest money; needs the owner's developer accounts (see OWNER_TODO.md).
+2. **Own-site ads** – AdSense on yudhaesap.github.io/playpebble (later a custom domain). Apply at ~20 games.
+3. **Search traffic (SEO)** – every game page has a unique title, description, how-to and tips section; target "<mechanic> game online free" phrases.
+4. **Social traffic** – short gameplay clips per game (drafted in promo/, posted only with owner approval).
+Do not start paid ads until 7-day revenue per 1k plays is known and above cost per 1k plays.
 
-Money rules: ad spend stays at `ad_spend_cap_usd_per_day` in config.json (default 0). Any game with paid promotion must be stopped when its 7-day revenue is below its 7-day spend.
+## Daily run (every day)
+1. **Trend scout (CPO)** – pick ONE casual mechanic (TWO per day until 20 games are live, then one) trending this week that is not in `games/`. Mechanics only: never copy another game's code, art, name, characters or levels.
+2. **Game builder** – `games/<slug>/game.js` + `meta.json` following existing games: one `<canvas id="c">`, pointer + keyboard, `track()` events, `best()`, retry on game over, no external assets, original title (quick web check it isn't an existing game/trademark). Add 2–3 sentence "tips" text to meta `howto` for SEO.
+3. **Improver (COO)** – for each KILL/REWORK game in the latest report: one concrete improvement (difficulty curve, feedback/juice, clearer goal) or set `"status":"killed"`. Log in CHANGELOG.md.
+4. **Build + QA** – `python factory/build.py && python factory/qa.py`. Never publish a failing game.
+5. **Publish** – commit and push to main (GitHub Actions deploys).
+6. **Marketing (CMO)** – `promo/<date>.md`: 3 social captions + one 15-second vertical-video shot list for the new game; a portal-submission blurb (title, 160-char description, controls, tags).
+7. **Finance + report (CFO)** – update metrics/daily.csv if data sources are connected, run `python factory/report.py`, email the report.
+
+## Weekly review (Mondays, CEO)
+Add to that day's report: games live, top 3 games by plays and revenue, what was killed, the money from each channel, and ONE strategic decision for the coming week (e.g. double down on a winning genre, make sequels/variants of the top game, open a new portal). Winners get variants: if a game is in the top 3 for two weeks, build a themed variant instead of a new mechanic that day.
+
+## Hard limits
+No spending money, creating accounts, entering passwords, accepting terms, or posting publicly without the owner's explicit OK. No copying protected material. Everything else: decide and act.
