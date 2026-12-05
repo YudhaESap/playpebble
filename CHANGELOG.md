@@ -5,3 +5,6 @@
 
 ## 2026-12-04
 - Added Plank Reach and Hue Hatch (9 games live). No KILL/REWORK games (no metrics yet).
+
+## 2026-12-05
+- Added Tint Tide and Pane Popper (11 games live). No KILL/REWORK games (no metrics yet).

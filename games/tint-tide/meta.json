@@ -1,0 +1,4 @@
+{"slug":"tint-tide","title":"Tint Tide","emoji":"🌊","color":"#118ab2","w":400,"h":600,
+"tagline":"Flood the whole board with one color before you run out of moves.",
+"howto":"Tap a color button (or press 1–6) to repaint your corner region; it absorbs every touching tile of that color. Fill the entire grid within the move limit to clear the level. Tip: pick the color that touches the most tiles along your border, and aim toward the far corner first. Each level gives you one fewer move.",
+"added":"2026-12-05"}
