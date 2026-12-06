@@ -8,3 +8,6 @@
 
 ## 2026-12-05
 - Added Tint Tide and Pane Popper (11 games live). No KILL/REWORK games (no metrics yet).
+
+## 2026-12-06
+- Added Coil Crawl (snake) and Bop Burrow (whack-a-critter) (13 games live). No KILL/REWORK games (no metrics yet).
