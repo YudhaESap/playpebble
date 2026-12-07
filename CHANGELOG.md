@@ -11,3 +11,6 @@
 
 ## 2026-12-06
 - Added Coil Crawl (snake) and Bop Burrow (whack-a-critter) (13 games live). No KILL/REWORK games (no metrics yet).
+
+## 2026-12-07
+- Added Pebble Smash (brick breaker) and Kite Drift (one-tap flyer) (15 games live). No KILL/REWORK games (no metrics yet).
