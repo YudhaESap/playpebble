@@ -14,3 +14,6 @@
 
 ## 2026-12-07
 - Added Pebble Smash (brick breaker) and Kite Drift (one-tap flyer) (15 games live). No KILL/REWORK games (no metrics yet).
+
+## 2026-12-08
+- Added Trio Tray (triple tile match) and Echo Pads (memory sequence) (17 games live). No KILL/REWORK games (no metrics yet).
