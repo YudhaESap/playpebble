@@ -1,0 +1,4 @@
+{"slug":"slab-slot","title":"Slab Slot","emoji":"🧩","color":"#8338ec","w":400,"h":580,
+"tagline":"Drag block shapes onto the grid and clear full rows and columns.",
+"howto":"Drag each of the three shapes onto the 8×8 grid (or press 1/2/3 to pick a shape, arrows to move, Enter to drop). Filling a whole row or column clears it; clearing several at once scores a combo bonus. The game ends when none of your shapes fit. Tip: keep the centre open and save a spot for the big 3×3 square — corners and edges are the safest place for long bars.",
+"added":"2026-12-09"}

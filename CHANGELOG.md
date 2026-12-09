@@ -17,3 +17,6 @@
 
 ## 2026-12-08
 - Added Trio Tray (triple tile match) and Echo Pads (memory sequence) (17 games live). No KILL/REWORK games (no metrics yet).
+
+## 2026-12-09
+- Added Slab Slot (block placement puzzle) and Hoop Flick (basketball flick) (19 games live). No KILL/REWORK games (no metrics yet).
