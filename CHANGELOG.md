@@ -20,3 +20,6 @@
 
 ## 2026-12-09
 - Added Slab Slot (block placement puzzle) and Hoop Flick (basketball flick) (19 games live). No KILL/REWORK games (no metrics yet).
+
+## 2026-12-10
+- Added Boing Ladder (vertical jumper) and Swipe Orchard (swipe slicer) (21 games live). No KILL/REWORK games (no metrics yet). 20+ games: AdSense application now unblocked (owner).
