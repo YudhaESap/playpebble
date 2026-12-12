@@ -23,3 +23,6 @@
 
 ## 2026-12-10
 - Added Boing Ladder (vertical jumper) and Swipe Orchard (swipe slicer) (21 games live). No KILL/REWORK games (no metrics yet). 20+ games: AdSense application now unblocked (owner).
+
+## 2026-12-12
+- Added Lot Loose (parking-jam unblock puzzle) (23 games live; 20+ reached, now one new game per day). No KILL/REWORK games (no metrics yet).
